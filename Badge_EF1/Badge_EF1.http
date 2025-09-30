@@ -1,0 +1,6 @@
+@Badge_EF1_HostAddress = http://localhost:5246
+
+GET {{Badge_EF1_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
